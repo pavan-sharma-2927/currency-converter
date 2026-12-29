@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>currency converter</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <h2>Currency Converter</h2>
+    <div>
+        <div id="inputs">
+            <input type="number" placeholder="Enter Amount">
+
+        </div>
+        <br>
+        <div id="flag">
+            <div id="from">
+                <div id="from_flage">
+                    &emsp;&emsp;&ensp;
+                    <img src="https://flags.restcountries.com/v5/w640/us.png" >
+                </div>
+                <div id="c_code">
+                    <select name="c_code" class="currency" id="from_select" onselect="get_flage()">
+                        <optgroup label="Currency">
+                            <option value="USD">USD</option>
+
+                        </optgroup>
+                    </select>
+                </div>
+
+            </div>
+            <IMG src="../currency converter/right-long-solid.png"></IMG>
+            <div id="to">
+                <div id="to_flage">
+                    <img src="https://flags.restcountries.com/v5/w640/in.png">
+                </div>
+                <div id="c_code">
+                    <select name="c_code" class="currency" id="to_select">
+                        <optgroup label="Currency">
+                            <option value="INR">INR</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+        <br>
+        <button onclick="convert_currency()"> Convert</button>  <br>
+        <div id="result">  
+        </div>
+        <p></p>
+    </div>
+
+    
+</body>
+
+<script src="codes.js"></script>
+<script src="currency.js"></script>
+</html>
